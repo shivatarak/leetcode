@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shivatarak/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shivatarak/leetcode/tree/master/0027-remove-element) |
 | [0039-combination-sum](https://github.com/shivatarak/leetcode/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/shivatarak/leetcode/tree/master/0040-combination-sum-ii) |
 | [0045-jump-game-ii](https://github.com/shivatarak/leetcode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/shivatarak/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/shivatarak/leetcode/tree/master/0047-permutations-ii) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/shivatarak/leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/shivatarak/leetcode/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/shivatarak/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/shivatarak/leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/shivatarak/leetcode/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/shivatarak/leetcode/tree/master/0077-combinations) |
