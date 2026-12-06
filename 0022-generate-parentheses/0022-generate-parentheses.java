@@ -1,29 +1,20 @@
-
 class Solution {
-    List<String> l = new ArrayList<>();
-
     public List<String> generateParenthesis(int n) {
-        StringBuilder sb = new StringBuilder();
-        solve(sb, n, 0, 0);
-        return l;
+        List<String>ans=new ArrayList<>();
+        String temp="";
+        backtrack(ans,temp,n,0,0);
+        return ans;
     }
-
-    void solve(StringBuilder sb, int n, int f, int b) {
-        if (sb.length() == 2 * n) {
-            l.add(sb.toString());
+    public void backtrack(List<String> ans,String temp,int n,int o,int c){
+        if(o==n && c==n){
+            ans.add(temp);
             return;
         }
-
-        if (f < n) {
-            sb.append('(');
-            solve(sb, n, f + 1, b);
-            sb.deleteCharAt(sb.length() - 1);
+        if(o<n){
+            backtrack(ans,temp+'(',n,o+1,c);
         }
-
-        if (b < f) {
-            sb.append(')');
-            solve(sb, n, f, b + 1);
-            sb.deleteCharAt(sb.length() - 1);
+        if(c<o){
+            backtrack(ans,temp+')',n,o,c+1);
         }
     }
 }
