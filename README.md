@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/shivatarak/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/shivatarak/leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/shivatarak/leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/shivatarak/leetcode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/shivatarak/leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shivatarak/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/shivatarak/leetcode/tree/master/0118-pascals-triangle) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/shivatarak/leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/shivatarak/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/shivatarak/leetcode/tree/master/0058-length-of-last-word) |
+| [0079-word-search](https://github.com/shivatarak/leetcode/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/shivatarak/leetcode/tree/master/0091-decode-ways) |
 | [0131-palindrome-partitioning](https://github.com/shivatarak/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/shivatarak/leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/shivatarak/leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/shivatarak/leetcode/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/shivatarak/leetcode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/shivatarak/leetcode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/shivatarak/leetcode/tree/master/0733-flood-fill) |
@@ -396,12 +399,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/shivatarak/leetcode/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/shivatarak/leetcode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/shivatarak/leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/shivatarak/leetcode/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/shivatarak/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/shivatarak/leetcode/tree/master/0257-binary-tree-paths) |
 | [0797-all-paths-from-source-to-target](https://github.com/shivatarak/leetcode/tree/master/0797-all-paths-from-source-to-target) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/shivatarak/leetcode/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/shivatarak/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/shivatarak/leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/shivatarak/leetcode/tree/master/0101-symmetric-tree) |
