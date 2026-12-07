@@ -17,7 +17,7 @@ class Solution {
                 indegree[a]++;
             }
         }
-        boolean vis[]=new boolean[n];
+        //boolean vis[]=new boolean[n];
         Queue<Integer>q=new LinkedList<>();
         for(int i=0;i<n;i++){
             if(indegree[i]==0){
