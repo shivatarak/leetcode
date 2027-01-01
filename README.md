@@ -336,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/shivatarak/leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/shivatarak/leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/shivatarak/leetcode/tree/master/0278-first-bad-version) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/shivatarak/leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Breadth-First Search
 |  |
@@ -640,4 +641,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/shivatarak/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shivatarak/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
